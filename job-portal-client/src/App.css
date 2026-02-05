@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100;9..40,200;9..40,300;9..40,400;9..40,500;9..40,600;9..40,700;9..40,800;9..40,900;9..40,1000&display=swap');
+
+body {
+  font-family: "DM Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation / Common Styles */
+
+.active {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+li {
+  list-style-type: none;
+}
+
+/* Buttons */
+
+.btns {
+  padding: 9px 18px;
+  margin-right: 8px;
+  background-color: transparent;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btns:hover {
+  background-color: #f3f4f6;
+}
+
+/* ================= JOBS PAGE ================= */
+
+.card {
+  margin: 18px;
+  padding: 18px;
+  border: 1.8px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card-reviews {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.rating-star {
+  color: #d4af37;
+}
+
+.total-reviews {
+  font-size: 0.85rem;
+  margin-left: 8px;
+  color: #6b7280;
+}
+
+.card-price {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bag-icon {
+  color: #4b5563;
+}
+
+/* ========== SIDEBAR ========== */
+
+.sidebar-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.sidebar-items {
+  margin-top: 18px;
+}
+
+.sidebar-label-container {
+  display: block;
+  position: relative;
+  padding-left: 32px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Hide default radio/checkbox */
+.sidebar-label-container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Custom checkmark */
+.checkmark {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  height: 18px;
+  width: 18px;
+  background-color: #e5e7eb;
+  border-radius: 50%;
+}
+
+/* Gradient for "All" category */
+.all {
+  background: linear-gradient(90deg, #2563eb, #dc2626);
+}
+
+/* Hover effect */
+.sidebar-label-container:hover input ~ .checkmark {
+  background-color: #d1d5db;
+}
+
+/* Checked state */
+.sidebar-label-container input:checked ~ .checkmark {
+  background-color: #2563eb;
+}
+
+/* Inner dot */
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.sidebar-label-container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+.sidebar-label-container .checkmark:after {
+  top: 5px;
+  left: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+}
+
+/* Divider line */
+.line {
+  margin-top: 2.5rem;
+  border: 0.8px solid #f3f4f6;
+}
+
+/* ========== CREATE JOB PAGE ========== */
+
+.create-job-flex {
+  @apply flex flex-col lg:flex-row items-center justify-between gap-10;
+}
+
+.create-job-input {
+  @apply block w-full flex-1 bg-white py-2 pl-4 text-gray-900 placeholder:text-gray-400 focus:outline-none sm:text-sm sm:leading-6;
+}
